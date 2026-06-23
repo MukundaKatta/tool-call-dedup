@@ -18,6 +18,11 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://github.com/MukundaKatta/tool-call-dedup"
+Repository = "https://github.com/MukundaKatta/tool-call-dedup"
+Issues = "https://github.com/MukundaKatta/tool-call-dedup/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+tool_call_dedup = ["py.typed"]
